@@ -68,11 +68,11 @@ This project emphasizes:
 1. Clone or download the repository.  
 2. Compile using any C compiler:
    ```bash
-   gcc patient_management.c -o patient_management
+   gcc source_code.c -o patient_management.exe
    ```
 3. Run the executable:
    ```bash
-   ./patient_management
+   patient_management.exe
    ```
 4. Enter a valid password to log in (e.g., 232, 223, 222, 836, 596).
 
