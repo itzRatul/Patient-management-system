@@ -82,9 +82,9 @@ This project emphasizes:
 ```
 Patient-Management-System/
 │
-├── patient_management.c   # Main source code
-├── patients.txt           # Data file (auto-generated)
-└── README.md              # Project documentation
+├── source_code.c         # Main source code
+├── patients.txt          # Data file (auto-generated)
+└── README.md             # Project documentation
 ```
 
 ---
